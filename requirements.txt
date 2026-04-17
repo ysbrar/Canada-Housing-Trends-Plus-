@@ -1,0 +1,8 @@
+pandas>=2.2
+numpy>=1.26
+requests>=2.31
+plotly>=5.22
+streamlit>=1.36
+statsmodels>=0.14
+python-dateutil>=2.9
+scikit-learn>=1.5
