@@ -4,6 +4,8 @@ An interactive dashboard analysing Canada's **New Housing Price Index (NHPI)** u
 
 Built with **Python, Pandas, Plotly, Streamlit, and Statsmodels**.
 
+Live Demo: https://ysbrar-canada-housing-trends-plus--srcapp-v9vpp9.streamlit.app
+
 ---
 
 ## 📊 Features
